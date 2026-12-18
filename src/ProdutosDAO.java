@@ -29,7 +29,9 @@ public class ProdutosDAO {
         }
     }
 
-    public ArrayList<ProdutosDTO> listarProdutos() {
+    // Método responsável por listar os produtos cadastrados
+      
+        public ArrayList<ProdutosDTO> listarProdutos() {
         listagem.clear();
         String sql = "SELECT id, nome, valor, status FROM produtos";
         try {
