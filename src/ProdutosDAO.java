@@ -29,7 +29,7 @@ public class ProdutosDAO {
         }
     }
 
-    // Método responsável por listar os produtos cadastrados
+    // Método responsável por listar oss produtos cadastrados
       
         public ArrayList<ProdutosDTO> listarProdutos() {
         listagem.clear();
